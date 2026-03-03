@@ -48,7 +48,8 @@ public class Main {
                 current += step;
             }
 
-            System.out.printf("Thread %d: sum=%f count=%f2\n", id + 1, sum, count);
+            // ВИПРАВЛЕНО: було count=%f2, стало count=%f
+            System.out.printf("Thread %d: sum=%f count=%f\n", id + 1, sum, count);
         }
 
         public void setRunning(boolean running) {
